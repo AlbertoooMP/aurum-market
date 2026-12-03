@@ -1,0 +1,136 @@
+{
+  "ndcg_at_10": 0.5105215592950763,
+  "recall_at_10": 0.20505730828311475,
+  "mrr_at_10": 0.7125,
+  "ann_recall_at_10": 0.9944444444444444,
+  "latency_p50_ms": 25.30280000064522,
+  "latency_p95_ms": 46.77164002787322,
+  "n_measurements": 160,
+  "warmup": 5,
+  "repetitions_per_query": 20,
+  "latency_scope": "end_to_end_embedding_count_and_qdrant",
+  "index_latency": {
+    "latency_p50_ms": 5.394299980252981,
+    "latency_p95_ms": 25.60393483145162,
+    "n_measurements": 1440
+  },
+  "duplicates": {
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0,
+    "tp": 7,
+    "fp": 0,
+    "fn": 0,
+    "tn": 7,
+    "correct_candidates": 7,
+    "errors": []
+  },
+  "threshold": 0.91228524,
+  "environment": {
+    "platform": "Windows-11-10.0.26200-SP0",
+    "python": "3.12.14",
+    "processor": "Intel64 Family 6 Model 141 Stepping 1, GenuineIntel",
+    "logical_cpus": 12,
+    "packages": {
+      "numpy": "2.5.5",
+      "pandas": "3.1.2",
+      "scikit-learn": "1.9.1",
+      "faiss-cpu": "1.16.0",
+      "qdrant-client": "1.18.0",
+      "sentence-transformers": "5.7.0",
+      "torch": "2.15.0+cpu"
+    },
+    "faiss_threads": 1
+  },
+  "ingestion_seconds": 27.687348100123927,
+  "catalog_count": 15000,
+  "index_status": {
+    "status": "green",
+    "count": 15000,
+    "indexed_vectors_count": 15000,
+    "segments_count": 2,
+    "full_scan_threshold": 10
+  },
+  "initial_index_status": {
+    "status": "green",
+    "count": 15000,
+    "indexed_vectors_count": 15000,
+    "segments_count": 2,
+    "full_scan_threshold": 10
+  },
+  "relevant_labels": [
+    "E",
+    "S"
+  ],
+  "filters": [
+    {
+      "workload_id": "FILTER-001",
+      "query_text": "herramienta inalámbrica para perforar",
+      "brand": "Einhell",
+      "n_hits": 10,
+      "all_match": true,
+      "excluded_global_ids": [
+        "B01N5T6SL4",
+        "B07ZVQB12X",
+        "B0895P143D",
+        "B074C6F1T2",
+        "B084YSRDZZ"
+      ]
+    },
+    {
+      "workload_id": "FILTER-002",
+      "query_text": "tableta ligera para estudiar y tomar apuntes",
+      "brand": "Apple",
+      "n_hits": 10,
+      "all_match": true,
+      "excluded_global_ids": [
+        "B08CXS5CNM",
+        "B07BLTPZBC",
+        "B0723D9V79",
+        "B0796M35H5",
+        "B07P66VGC6",
+        "B07K23BCGD",
+        "B07VZLJTDJ",
+        "B07MFTB1XJ",
+        "B07Y5BCG4X",
+        "B07WD2458Y"
+      ]
+    },
+    {
+      "workload_id": "FILTER-003",
+      "query_text": "zapatillas cómodas para salir a correr",
+      "brand": "NIKE",
+      "n_hits": 10,
+      "all_match": true,
+      "excluded_global_ids": [
+        "B01N2L4KEM",
+        "B08YVLVKFD",
+        "B08D8S41H1",
+        "B07WS7DXCZ",
+        "B07GBTZRFX",
+        "B01MYX29AW"
+      ]
+    },
+    {
+      "workload_id": "FILTER-004",
+      "query_text": "monitor para trabajar con varias ventanas",
+      "brand": "SAMSUNG",
+      "n_hits": 10,
+      "all_match": true,
+      "excluded_global_ids": [
+        "B0757KX24T",
+        "B01N4L6MLM",
+        "B07T4HQS2N",
+        "B08CMT84WQ",
+        "B095WJS793",
+        "B08HGJ1BC4",
+        "B085CCVMSQ",
+        "B0158L13M4",
+        "B091284CCX",
+        "B08P73TP12"
+      ]
+    }
+  ],
+  "mutations_verified": true,
+  "elapsed_seconds": 139.0714054000564
+}

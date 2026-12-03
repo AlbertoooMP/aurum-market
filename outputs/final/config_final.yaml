@@ -1,0 +1,44 @@
+embeddings:
+  model: intfloat/multilingual-e5-small
+  revision: 614241f622f53c4eeff9890bdc4f31cfecc418b3
+  dimension: 384
+  batch_size: 32
+  max_length: 512
+  device: cpu
+  text_fields:
+  - title
+  - text
+  document_prefix: 'passage: '
+  query_prefix: 'query: '
+  selected_field: text
+database:
+  collection: aurum_market
+  batch_size: 256
+  timeout_seconds: 180
+  visibility_timeout_seconds: 15
+  indexing_threshold: 1000
+  full_scan_threshold: 10
+hnsw:
+  m: 24
+  ef_construct: 120
+  ef_search:
+  - 32
+  - 64
+  - 128
+  min_ann_recall: 0.95
+  selected_ef: 64
+search:
+  top_k: 10
+duplicates:
+  threshold: 0.91228524
+  role: document
+  rule: top1_cosine_gte_threshold
+evaluation:
+  relevant_labels:
+  - E
+  - S
+  warmup: 5
+  repetitions: 20
+  seed: 42
+snapshot_sha256: f02c4eca27d2d5e83ddeb262d2a8e2aa92bc5c1bb4e6a1e4183c35f1208d5c44
+catalog_size: 15000

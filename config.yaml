@@ -1,0 +1,31 @@
+embeddings:
+  model: intfloat/multilingual-e5-small
+  revision: null
+  dimension: 384
+  batch_size: 32
+  max_length: 512
+  device: cpu
+  text_fields: [title, text]
+  document_prefix: 'passage: '
+  query_prefix: 'query: '
+database:
+  collection: aurum_market
+  batch_size: 256
+  timeout_seconds: 180
+  visibility_timeout_seconds: 15
+  indexing_threshold: 1000
+  full_scan_threshold: 10
+hnsw:
+  m: 24
+  ef_construct: 120
+  ef_search: [32, 64, 128]
+  min_ann_recall: 0.95
+search:
+  top_k: 10
+duplicates:
+  threshold: null
+evaluation:
+  relevant_labels: [E, S]
+  warmup: 5
+  repetitions: 20
+  seed: 42

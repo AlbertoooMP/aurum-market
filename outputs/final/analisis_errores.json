@@ -1,0 +1,85 @@
+{
+  "cases": [
+    {
+      "type": "representation",
+      "query": "base tapizada 160x200 sin patas",
+      "product_id": "B00T9YBL6K",
+      "evidence": "Producto E fuera del top-10 exacto; revisar representación y texto; no atribuible a ANN."
+    },
+    {
+      "type": "representation",
+      "query": "botines marrones mujer tacon medio",
+      "product_id": "B079FTG3Z7",
+      "evidence": "Producto etiquetado I en top-10 exacto; el índice no es la causa."
+    },
+    {
+      "type": "representation",
+      "query": "convertibles 2 en 1 portátil tactil",
+      "product_id": "B07TCMJQTF",
+      "evidence": "Producto E fuera del top-10 exacto; revisar representación y texto; no atribuible a ANN."
+    },
+    {
+      "type": "index",
+      "query": "cámaras bridge baratas",
+      "product_id": "0130085316",
+      "evidence": "ID presente en top-10 exacto y ausente en ANN; revisar empates y scores."
+    },
+    {
+      "type": "representation",
+      "query": "cámaras bridge baratas",
+      "product_id": "B00FWVM4RE",
+      "evidence": "Producto E fuera del top-10 exacto; revisar representación y texto; no atribuible a ANN."
+    },
+    {
+      "type": "representation",
+      "query": "disfraz halloween talla grande hombre",
+      "product_id": "B07GSVQG2R",
+      "evidence": "Producto E fuera del top-10 exacto; revisar representación y texto; no atribuible a ANN."
+    },
+    {
+      "type": "representation",
+      "query": "estantes sin taladro habitacion",
+      "product_id": "B00OXNEU5Q",
+      "evidence": "Producto E fuera del top-10 exacto; revisar representación y texto; no atribuible a ANN."
+    },
+    {
+      "type": "representation",
+      "query": "funda ipad air 4 sin tapa",
+      "product_id": "B08CXPPSX8",
+      "evidence": "Producto E fuera del top-10 exacto; revisar representación y texto; no atribuible a ANN."
+    },
+    {
+      "type": "representation",
+      "query": "lentejas sin gluten",
+      "product_id": "B0046ZFHO4",
+      "evidence": "Producto E fuera del top-10 exacto; revisar representación y texto; no atribuible a ANN."
+    },
+    {
+      "type": "data_or_filter",
+      "query": "herramienta inalámbrica para perforar",
+      "product_id": "B01N5T6SL4",
+      "evidence": "El filtro nativo de marca Einhell excluye este candidato global (restricción intencionada, no necesariamente fallo)."
+    },
+    {
+      "type": "data_or_filter",
+      "query": "tableta ligera para estudiar y tomar apuntes",
+      "product_id": "B08CXS5CNM",
+      "evidence": "El filtro nativo de marca Apple excluye este candidato global (restricción intencionada, no necesariamente fallo)."
+    },
+    {
+      "type": "data_or_filter",
+      "query": "zapatillas cómodas para salir a correr",
+      "product_id": "B01N2L4KEM",
+      "evidence": "El filtro nativo de marca NIKE excluye este candidato global (restricción intencionada, no necesariamente fallo)."
+    },
+    {
+      "type": "data_or_filter",
+      "query": "monitor para trabajar con varias ventanas",
+      "product_id": "B0757KX24T",
+      "evidence": "El filtro nativo de marca SAMSUNG excluye este candidato global (restricción intencionada, no necesariamente fallo)."
+    }
+  ],
+  "index_misses_observed": 1,
+  "persistence_failures_observed": false,
+  "note": "No se atribuye un fallo de consistencia si todas las escrituras verificadas fueron visibles. Las exclusiones intencionadas no se cuentan como fallos."
+}

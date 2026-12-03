@@ -1,0 +1,63 @@
+{
+  "count": 1500,
+  "index": {
+    "status": "green",
+    "count": 1500,
+    "indexed_vectors_count": 1500,
+    "segments_count": 2,
+    "full_scan_threshold": 10
+  },
+  "field": "text",
+  "hits": [
+    {
+      "record_id": "389e7c04-a557-527e-8dfd-bcc9df5d4134",
+      "product_id": "B01N6Y6G16",
+      "title": "Einhell Atornillador inalámbrico TE-CD 18 Li-i Brushless Power X-Change (con función de impacto, Li-Ion, 18 V, 2 velocidades, 60 Nm, luz LED, maletín, incl. 2 baterías de 2,0 Ah y cargador)",
+      "brand": "Einhell",
+      "color": "",
+      "locale": "es",
+      "catalog_version": 1,
+      "active": true,
+      "rank": 1,
+      "score": 0.88684785
+    }
+  ],
+  "experiments": [
+    {
+      "experiment": "BM25",
+      "configuration": {
+        "field": "text",
+        "k1": 1.5,
+        "b": 0.75,
+        "score": "BM25"
+      },
+      "ndcg_at_10": 0.5874906638574826,
+      "recall_at_10": 0.2756599807003033,
+      "mrr_at_10": 0.84375,
+      "latency_p50_ms": 0.4563999827951193,
+      "latency_p95_ms": 0.6024350470397621,
+      "n_measurements": 160,
+      "warmup": 5,
+      "repetitions_per_query": 20
+    },
+    {
+      "experiment": "E5_text",
+      "configuration": {
+        "field": "text",
+        "model": "intfloat/multilingual-e5-small",
+        "revision": "614241f622f53c4eeff9890bdc4f31cfecc418b3",
+        "metric": "inner_product_L2",
+        "algorithm": "IndexFlatIP"
+      },
+      "ndcg_at_10": 0.642699199147347,
+      "recall_at_10": 0.2830241443144669,
+      "mrr_at_10": 0.8125,
+      "latency_p50_ms": 0.07459998596459627,
+      "latency_p95_ms": 0.0961999234277755,
+      "n_measurements": 160,
+      "warmup": 5,
+      "repetitions_per_query": 20
+    }
+  ],
+  "note": "Muestra de depuración; no evaluable."
+}

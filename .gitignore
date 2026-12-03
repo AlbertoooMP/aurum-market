@@ -1,0 +1,21 @@
+# Entorno virtual
+.venv/
+
+# Variables de entorno
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+.pytest_cache/
+*.pyc
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Cachés locales
+.cache/
+
+# Archivos temporales
+*.tmp
